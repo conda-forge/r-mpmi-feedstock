@@ -3,7 +3,7 @@
 
 package:
   name: r-mpmi
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -14,7 +14,7 @@ source:
     - Makevars.patch  # [win]
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
